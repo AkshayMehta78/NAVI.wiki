@@ -12,6 +12,9 @@ TEAM:
 Akshay Mehta
 Raj Patel
 David Bochan
-Sara Lin
+Sarah Lin
+
+Pictures:
+![](https://photos.app.goo.gl/wgYQyHnCVw5GpaXt5)
 
 
