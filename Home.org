@@ -9,12 +9,11 @@ Drishti is a simple application, which is reading notification populated by navi
 The main idea of the proposed application to make person aware of path he is walking and also the obstacle in the path. 
 
 TEAM:
-Akshay Mehta
-Raj Patel
-David Bochan
-Sarah Lin
+* Akshay Mehta
+* Raj Patel
+* David Bochan
+* Sarah Lin
 
 Pictures:
-![](https://photos.google.com/share/AF1QipOwndvbW6Kc4f220JXc8KKDAs1pi6XVDGIFD-sLAeBTG8EWZ2c3U0yRTmOBpXxcug/photo/AF1QipMvv9INxoZesc4R9gQ2nJ14efXRdeeSFiObUiic?key=ZEtzdHdqNndIc2xVT1pFd05HYVVpVU5sYmtrRnhB)
-
+[[https://drive.google.com/file/d/1tufOB9JrKu37yFzzpHVWE8r49m2usviX/view?usp=sharing]]
 
