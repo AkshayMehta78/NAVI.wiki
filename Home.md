@@ -1,19 +1,21 @@
-Welcome to the Navi wiki!
+# NAVI
 
 *N*avigation *A*ssistant for *V*isually *I*mpaired
 
-A quick attachable wear-band for navigating by vibration with no need to look at your device. It is for bicycle riders and walkers, when you need your hands free.
+A quick attachable wear-clip for navigating by vibration with no need to look at your device. It is for bicycle riders and walkers, when you need your hands free.
 
-NAVI is a simple application, which is reading notification populated by navigation app. If navigation notified to turn right, application read this notification, sends to IOT enabled wearable and makes vibration in your right band.
+NAVI consists of a wearable and an application, which is reading notification populated by your favourite navigation app. If your navigation app notifies you to turn right, our application gets this notification, sends it to the right wearable and emits a vibration, so you know where to go without looking on your phone.
 
-The main idea of the proposed application to make person aware of path he is walking and also the obstacle in the path. 
+NAVI is one specific use case of our wearable. The wearable is BLE enabled and can emit vibrations on specific events.
 
-TEAM:
+# Team
+
 * Akshay Mehta
 * Raj Patel
 * David Bochan
 * Sarah Lin
 
-First Sketch Prototype :
+# First Sketch Prototype
+
 [[https://drive.google.com/file/d/1tufOB9JrKu37yFzzpHVWE8r49m2usviX/view?usp=sharing]]
 
