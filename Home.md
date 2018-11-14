@@ -5,9 +5,10 @@
 An attachable wear-clip for navigation by vibration with no need to look at your device. As a bicycle rider or walker you can easily navigate and still keep your focus on surroundings and the traffic around you.
 
 NAVI consists of a wearable and an application. The app is subscribing to notifications populated by your favourite navigation app. If your navigation app notifies you to turn right, our app gets this notification, sends it to the respective wearable, which then emits a vibration, so you know where to go next.
+
 ## Wearable
 
-NAVI is one specific use case of our wearable. The wearable is BLE enabled and can emit vibrations on specific events. It can be clipped on all kind of clothes (shoes, socks, gloves, pants..) with any quantity simultaneously.
+NAVI is one specific use case of our wearable. The wearable is BLE enabled and can emit vibrations on specific events. It can be clipped on all kind of clothes (shoes, socks, gloves, pants..) with any quantity working seamlessly together.
 
 ## Team
 
@@ -16,8 +17,6 @@ NAVI is one specific use case of our wearable. The wearable is BLE enabled and c
 * David Bochan
 * Sarah Lin
 
-
-
 ## Ressources
 
 Introduction-Slides:
@@ -25,4 +24,3 @@ Introduction-Slides:
 
 First Sketch-Prototype:
 [[https://drive.google.com/file/d/1tufOB9JrKu37yFzzpHVWE8r49m2usviX/view?usp=sharing]]
-
