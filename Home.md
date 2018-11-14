@@ -1,6 +1,6 @@
 ## NAVI
 
-*N*avigation *A*ssistant for *V*isually *I*mpaired
+**N**avigation **A**ssistant for **V**isually **I**mpaired
 
 A quick attachable wear-clip for navigating by vibration with no need to look at your device. It is for bicycle riders and walkers, when you need your hands free.
 
