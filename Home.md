@@ -16,7 +16,13 @@ NAVI is one specific use case of our wearable. The wearable is BLE enabled and c
 * David Bochan
 * Sarah Lin
 
-## First Sketch Prototype
 
+
+## Ressources
+
+Introduction-Slides:
+[[https://docs.google.com/presentation/d/1TZ8XhSu1PXlM1psIsYSdlRGgO7vTr8AvwXmdEkikhWc/edit?usp=sharing]]
+
+First Sketch-Prototype:
 [[https://drive.google.com/file/d/1tufOB9JrKu37yFzzpHVWE8r49m2usviX/view?usp=sharing]]
 
