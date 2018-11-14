@@ -6,6 +6,8 @@ An attachable wear-clip for navigating by vibration with no need to look at your
 
 NAVI consists of a wearable and an application, which is reading notification populated by your favourite navigation app. If your navigation app notifies you to turn right, our application gets this notification, sends it to the right wearable and emits a vibration, so you know where to go without looking on your phone.
 
+## Wearable
+
 NAVI is one specific use case of our wearable. The wearable is BLE enabled and can emit vibrations on specific events.
 
 ## Team
