@@ -20,7 +20,7 @@ NAVI is one specific use case of our wearable. The wearable is BLE enabled and c
 ## Ressources
 
 Introduction-Slides:
-[[https://docs.google.com/presentation/d/1FSnCUtE8dhkhliH6wBDvC82XJHv76wyfjqsZHQjOuTo/edit?usp=sharing]
+[[https://docs.google.com/presentation/d/1FSnCUtE8dhkhliH6wBDvC82XJHv76wyfjqsZHQjOuTo/edit?usp=sharing]]
 
 First Sketch-Prototype:
 [[https://drive.google.com/file/d/1tufOB9JrKu37yFzzpHVWE8r49m2usviX/view?usp=sharing]]
